@@ -1,467 +1,368 @@
-# 🚀 MarketSathi AI
+# MarketSathi AI 🚀
 
-### AI-Powered Business, E-Commerce & Market Research Intelligence Platform
+**Your Smartest Companion for Every Market**
 
-<p align="center">
-  <a href="https://market-sathi-ai.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_APP-Visit_Now-16A34A?style=for-the-badge" alt="Live Application"/>
-  </a>
-  <img src="https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge" alt="HackFlame 2.0"/>
-  <img src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel"/>
-</p>
+Premium, 100% FREE AI-powered market intelligence platform combining stock market analysis, business intelligence, e-commerce research, and AI-driven insights—all in one place.
 
----
+## ✨ Features
 
-## 🏆 Hackathon Participation
+### 🏠 Core Modules
 
-**MarketSathi AI is developed as a hackathon project for HackFlame 2.0.**
+1. **AI Market Assistant** — Multilingual conversational AI (English, हिन्दी, বাংলা)
+2. **Stock Market Intelligence** — NIFTY 50, SENSEX, global indices, technical/fundamental analysis, AI forecasting
+3. **Business Intelligence** — AI business plan generator, competitor analysis, pricing strategies
+4. **E-Commerce Intelligence** — Trending product discovery, demand analysis, competitor pricing
+5. **AI Research Lab** — Generate market reports, compare companies, export as PDF
+6. **Smart Dashboard** — Personalized market overview, watchlists, recommendations
+7. **User Features** — Google OAuth + email login, profiles, saved reports, chat history
+8. **Admin Panel** — User management, analytics, API config monitoring
 
-Our team aims to combine Artificial Intelligence, business intelligence, e-commerce research and financial market information into one intelligent platform.
+### 🎨 Design
+- **Dark/Light theme** switching
+- **Glassmorphism** UI with blur effects
+- **Electric blue (#00D4FF) + purple (#7B2CBF)** gradient theme
+- **Responsive** desktop, tablet, mobile
+- **Smooth animations** with Framer Motion
 
-Through this project, we aim to demonstrate how AI-powered technologies can simplify market research, support entrepreneurs and help users explore business opportunities.
+### 🌍 Languages
+- English (default)
+- हिन्दी (Hindi)
+- বাংলা (Bengali)
+- Expandable architecture for more languages
 
----
-
-## 🌐 Live Application
-
-### 🔗 [Visit MarketSathi AI](https://market-sathi-ai.vercel.app/)
-
-Explore the live application and experience AI-powered business and market intelligence.
-
----
-
-## 💡 About the Project
-
-**MarketSathi AI** is an intelligent web-based platform designed to assist entrepreneurs, business owners, e-commerce sellers, researchers and market enthusiasts.
-
-It brings multiple intelligent services together in one platform, including:
-
-- AI Assistant
-- Business Intelligence
-- E-Commerce Intelligence
-- Market Research
-- Stock Market Intelligence
-
-The platform uses AI-powered generation and external market data integrations to help users explore business ideas, understand market trends, research products and obtain useful insights.
-
-Our goal is to make complex business and market information easier to explore through a centralized, user-friendly platform.
+### 💰 Pricing
+**100% FREE forever**. No subscriptions, payment gateways, premium tiers, or hidden charges.
 
 ---
 
-## ✨ Key Features
+## 🚀 Quick Start
 
-### 🤖 1. AI Assistant
-- AI-powered conversational assistance.
-- Contextual business and market-related responses.
-- Helps users explore ideas and research questions.
+### 1. Clone & Install
 
-### 💼 2. Business Intelligence
-- Business idea exploration.
-- Business planning assistance.
-- Competitor analysis.
-- Pricing strategy insights.
-- Marketing strategy recommendations.
+```bash
+cd "c:\Users\Subha\Downloads\MarketSathi Ai"
 
-### 🛒 3. E-Commerce Intelligence
-- Trending product research.
-- Product demand analysis.
-- Competitor pricing insights.
-- Product research assistance.
-- Market opportunity exploration.
+# Install dependencies
+npm install
 
-### 📊 4. Market Research
-- AI-assisted product research.
-- Market opportunity analysis.
-- Target customer exploration.
-- Business and product research insights.
+# Generate Prisma client
+npx prisma generate
+```
 
-### 📈 5. Stock Market Intelligence
-- Stock market information.
-- Stock quote exploration.
-- Financial market data integration.
-- Market research support.
+### 2. Configure Environment Variables
 
-### 🔐 6. Authentication
-- NextAuth.js integration.
-- Authentication configuration.
-- Database integration.
+Copy `.env.local` and fill in your API keys:
 
-### 📋 7. Dashboard
-- Centralized application dashboard.
-- Organized navigation.
-- Access to different intelligence modules.
+```bash
+cp .env.local .env
+
+# Edit .env with your keys:
+# - AI_API_KEY: Get free Gemini key at https://ai.google.dev
+# - ALPHA_VANTAGE_API_KEY: Get free key at https://alphavantage.co
+# - DATABASE_URL: PostgreSQL connection (optional for MVP)
+# - GOOGLE_CLIENT_ID/SECRET: OAuth setup (optional)
+```
+
+### 3. Run Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000)
 
 ---
 
-## 🛠️ Technology Stack
+## 📁 Project Structure
 
-| Technology | Purpose |
-|---|---|
-| Next.js 14 | Full-stack web framework |
-| React 18 | User interface |
-| TypeScript | Type-safe development |
-| Tailwind CSS | Responsive UI styling |
-| Prisma ORM | Database management |
-| Neon PostgreSQL | Cloud database |
-| NextAuth.js | Authentication |
-| Google Gemini API | AI-powered generation |
-| Alpha Vantage API | Financial market data |
-| Polygon / Massive API | Market data integration |
-| Upstox API | Market data integration |
-| Vercel | Deployment and hosting |
-| Git & GitHub | Version control and collaboration |
-
----
-
-## 🏗️ Project Structure
-
-```text
-MarketSathi-AI/
-│
+```
+MarketSathi Ai/
 ├── app/
-│   ├── api/
-│   │   ├── assistant/
-│   │   ├── auth/
-│   │   ├── business/
-│   │   ├── ecommerce/
-│   │   ├── research/
-│   │   └── stocks/
-│   │
-│   ├── admin/
-│   ├── assistant/
-│   ├── auth/
-│   ├── business/
-│   ├── dashboard/
-│   ├── ecommerce/
-│   ├── research/
-│   ├── stocks/
 │   ├── components/
-│   ├── globals.css
-│   └── layout.tsx
-│
+│   │   ├── navbar.tsx           # Main navigation
+│   │   ├── hero.tsx             # Landing hero section
+│   │   ├── features.tsx         # Feature cards
+│   │   ├── pricing.tsx          # Pricing card
+│   │   ├── footer.tsx           # Footer
+│   │   ├── ai-chat-widget.tsx   # Floating AI chat
+│   │   └── app-layout.tsx       # App sidebar layout
+│   ├── api/
+│   │   ├── assistant/           # AI chat endpoint
+│   │   ├── stocks/              # Stock data endpoint (Alpha Vantage)
+│   │   ├── business/            # Business intelligence AI
+│   │   ├── ecommerce/           # E-commerce research AI
+│   │   ├── research/            # Report generation
+│   │   └── auth/[...nextauth]/  # NextAuth OAuth
+│   ├── dashboard/page.tsx       # Smart Dashboard
+│   ├── stocks/page.tsx          # Stock Market Intelligence
+│   ├── business/page.tsx        # Business Intelligence
+│   ├── ecommerce/page.tsx       # E-Commerce Intelligence
+│   ├── research/page.tsx        # AI Research Lab
+│   ├── assistant/page.tsx       # AI Assistant (multilingual)
+│   ├── admin/page.tsx           # Admin Panel
+│   ├── auth/signin/page.tsx     # Sign In page
+│   ├── layout.tsx               # Root layout
+│   ├── page.tsx                 # Landing page
+│   └── globals.css              # Global styles
 ├── prisma/
-│   └── schema.prisma
-│
-├── public/
-├── backup/
-├── .env.example
-├── .gitignore
-├── package.json
-├── next.config.js
-├── tailwind.config.ts
-├── tsconfig.json
-├── LICENSE
-└── README.md
+│   └── schema.prisma            # Database schema (NextAuth + app models)
+├── package.json                 # Dependencies
+├── tailwind.config.js           # Tailwind config (glassmorphism, gradients)
+├── next.config.js               # Next.js config
+├── .env.example                 # Env template
+├── .env.local                   # Env vars (create after copy)
+└── README.md                    # This file
 ```
 
 ---
 
-# ⚙️ Installation & Setup
+## 🔑 API Keys & Configuration
 
-MarketSathi AI supports development on Windows, macOS and Linux.
+### Essential APIs (Free Tier Available)
 
-## 📋 Prerequisites
+| Service | URL | Use Case | Free Tier |
+|---------|-----|----------|-----------|
+| **Google Gemini** | https://ai.google.dev | AI Assistant, Reports, Business Intelligence | Yes, 60 req/min |
+| **Alpha Vantage** | https://alphavantage.co | Live Stock Data | Yes, 25 calls/day |
+| **Google OAuth** | https://console.developers.google.com | Google Sign-In | Yes |
+| **PostgreSQL** | Supabase / Neon / Railway | Database (optional MVP) | Yes |
 
-Install the following:
-
-- Node.js (LTS recommended)
-- npm
-- Git
-- Visual Studio Code (recommended)
-
-Verify installation:
-
-```bash
-node --version
-npm --version
-git --version
-```
-
-## 🪟 Windows Setup
-
-**Terminal:** Windows PowerShell
-
-```powershell
-# Clone the repository
-git clone https://github.com/subhadipchaulya123/MarketSathi
-
-# Enter the project directory
-cd "MarketSathi-AI"
-
-# Install dependencies
-npm.cmd install
-
-# Create environment file
-New-Item -ItemType File -Force .env.local
-
-# Open environment file
-notepad .env.local
-
-# Generate Prisma Client
-npx.cmd prisma generate
-
-# Synchronize database schema
-npx.cmd prisma db push
-
-# Start development server
-npm.cmd run dev
-```
-
-Open `http://localhost:3000` in your browser.
-
-**Production build:**
-
-```powershell
-npm.cmd run build
-npm.cmd run start
-```
-
-**Deploy to Vercel:**
-
-```powershell
-npx.cmd vercel --prod
-```
-
-## 🍎 macOS Setup
-
-**Terminal:** macOS Terminal
-
-```bash
-# Clone repository
-git clone https://github.com/subhadipchaulya123/MarketSathi
-
-# Enter project directory
-cd "MarketSathi-AI"
-
-# Install dependencies
-npm install
-
-# Create environment file
-touch .env.local
-
-# Open environment file
-open -e .env.local
-
-# Generate Prisma Client
-npx prisma generate
-
-# Synchronize database schema
-npx prisma db push
-
-# Start development server
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser.
-
-**Production build:**
-
-```bash
-npm run build
-npm run start
-```
-
-**Deploy to Vercel:**
-
-```bash
-npx vercel --prod
-```
-
-## 🐧 Linux Setup
-
-**Terminal:** Linux Terminal
-
-```bash
-# Clone repository
-git clone https://github.com/subhadipchaulya123/MarketSathi
-
-# Enter project directory
-cd "MarketSathi-AI"
-
-# Install dependencies
-npm install
-
-# Create environment file
-touch .env.local
-
-# Edit environment file
-nano .env.local
-
-# Generate Prisma Client
-npx prisma generate
-
-# Synchronize database schema
-npx prisma db push
-
-# Start development server
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser.
-
-**Production build:**
-
-```bash
-npm run build
-npm run start
-```
-
-**Deploy to Vercel:**
-
-```bash
-npx vercel --prod
-```
-
----
-
-## 🔑 Environment Configuration
-
-Create `.env.local` in the root directory and configure your credentials.
+### Environment Variables
 
 ```env
-# Application
+# .env or .env.local
 NEXTAUTH_URL=http://localhost:3000
-NEXTAUTH_SECRET=
+NEXTAUTH_SECRET=your-random-secret-string
 
-# Database
-DATABASE_URL=
-DIRECT_URL=
+# AI
+AI_API_KEY=your-gemini-api-key
+AI_MODEL=gemini-pro
 
-# AI Configuration
-AI_PROVIDER=gemini
-AI_API_KEY=
-AI_MODEL=
-AI_FALLBACK_MODEL=
+# Stock Data
+ALPHA_VANTAGE_API_KEY=your-alpha-vantage-key
 
-# Market Data APIs
-ALPHA_VANTAGE_API_KEY=
-POLYGON_API_KEY=
-UPSTOX_ACCESS_TOKEN=
+# Database (PostgreSQL)
+DATABASE_URL=postgresql://user:pass@localhost:5432/marketsathi
 
-# Optional
-COINGECKO_API_KEY=
-
-# Google Authentication
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
+# Google OAuth
+GOOGLE_CLIENT_ID=your-id
+GOOGLE_CLIENT_SECRET=your-secret
 ```
-
-**Security Notice:**
-
-- Never upload `.env.local` to GitHub.
-- Never expose API keys, passwords or access tokens.
-- Configure production credentials through Vercel Environment Variables.
-- Keep `.env.example` free of actual credentials.
 
 ---
 
-## 🗄️ Database Setup
+## 📝 Usage
 
-MarketSathi AI uses Prisma ORM and PostgreSQL.
+### Landing Page (`/`)
+- Animated hero with AI search interface
+- Feature cards (6 core modules)
+- Pricing (100% free)
+- Call-to-action buttons
+
+### Dashboard (`/dashboard`)
+- Market overview (NIFTY 50, SENSEX, etc.)
+- Quick access to all modules
+- Personal watchlist
+- AI insights recommendation
+
+### Stock Market (`/stocks`)
+- Search for stocks (NSE/BSE symbols)
+- Live quotes via Alpha Vantage
+- Technical & fundamental data
+- Watchlist management
+
+### Business Intelligence (`/business`)
+- AI Business Plan Generator
+- Competitor Analysis
+- Industry Research
+- Pricing Strategy
+- Marketing Recommendations
+
+### E-Commerce Intelligence (`/ecommerce`)
+- Trending Product Discovery
+- Demand Analysis
+- Competitor Pricing
+- Product Research
+
+### AI Research Lab (`/research`)
+- Generate market reports
+- Multiple report types (Market, Company, Industry, etc.)
+- Depth options (brief/standard/comprehensive)
+- Export as PDF or TXT
+- Save research projects
+
+### AI Assistant (`/assistant`)
+- Multilingual chat (English/हिन्दी/বাংলা)
+- Market expertise
+- Real-time conversations
+- Chat history
+
+### Admin Panel (`/admin`)
+- User management
+- API configuration monitoring
+- System status
+- Database setup guide
+
+### Sign In (`/auth/signin`)
+- Google OAuth login
+- Email + password (demo: demo@marketsathi.ai / demo123)
+- NextAuth integration
+
+---
+
+## 🛠 Development
+
+### Available Scripts
 
 ```bash
-# Generate Prisma Client
-npx prisma generate
+# Dev server (hot reload)
+npm run dev
 
-# Synchronize schema
-npx prisma db push
+# Production build
+npm run build
 
-# Validate schema
-npx prisma validate
+# Production server
+npm start
+
+# Linting
+npm run lint
+
+# Prisma
+npx prisma generate      # Generate client
+npx prisma migrate dev   # Create migration
+npx prisma studio       # Visual DB editor
 ```
 
----
+### Database Setup (Optional)
 
-## 🔌 API Endpoints
+1. Create PostgreSQL database:
+   ```sql
+   CREATE DATABASE marketsathi;
+   ```
 
-| Endpoint | Method | Purpose |
-|---|---|---|
-| `/api/assistant` | API-defined | AI Assistant |
-| `/api/auth/[...nextauth]` | NextAuth | Authentication |
-| `/api/business` | POST | Business Intelligence |
-| `/api/ecommerce` | POST | E-Commerce Intelligence |
-| `/api/research` | API-defined | Market Research |
-| `/api/stocks` | API-defined | Stock Market Intelligence |
+2. Update `DATABASE_URL` in `.env`:
+   ```
+   DATABASE_URL="postgresql://user:password@localhost:5432/marketsathi?schema=public"
+   ```
 
----
+3. Run migrations:
+   ```bash
+   npx prisma migrate dev --name init
+   ```
 
-# 👥 Meet Our Team
-
-### HackFlame 2.0 — Project Team
-
-We are a team of four members working together to develop MarketSathi AI through research, development, collaboration and innovation.
-
-| Team Member | Role | Responsibilities |
-|---|---|---|
-| **Subhadip Chaulya** | 👑 Team Leader & Website Developer | Project leadership, website development, frontend and backend implementation, feature integration and overall technical coordination. |
-| **Broti Adhikary** | 🔍 Research | Project research, information gathering, market research, feature research and collecting relevant insights for the platform. |
-| **Sneha Khatua** | 🌐 Website Publishing & Git/GitHub Management | Website publishing, deployment coordination, repository management, version control and GitHub collaboration. |
-| **Somashree Mondal** | 🎨 UI/UX Design, Testing & Documentation | User interface and user experience improvement, application testing, identifying issues, documentation and presentation support. |
-
-### 🤝 Teamwork & Collaboration
-
-Every member contributes to the development process through their respective responsibilities.
-
-Our collaboration combines technical development, research, design, testing and deployment to create a useful and accessible AI-powered platform.
+4. Schema includes:
+   - **NextAuth** models: Account, Session, User, VerificationToken
+   - **App** models: ChatMessage, Watchlist, SavedReport, ResearchProject
 
 ---
 
-## 🎯 Project Objectives
+## ⚠️ Important Notes
 
-- Make business intelligence more accessible.
-- Simplify product and market research.
-- Help entrepreneurs explore business opportunities.
-- Support e-commerce product research.
-- Provide convenient access to financial market information.
-- Demonstrate practical applications of Artificial Intelligence.
+### Data Accuracy
+- **Never fabricates** stock prices or financial statistics
+- Uses real data from Alpha Vantage (requires API key)
+- Clearly marks simulated/unavailable data
+- Always includes disclaimers for investment-related content
 
----
+### Security
+- **API keys** stored in backend `.env` only (never client-side)
+- **No secrets** in Git repo (.gitignore added)
+- NextAuth with JWT for session security
+- OAuth2 for Google authentication
 
-## 🚀 Future Improvements
-
-- 📊 Advanced market analytics and visualizations.
-- 🧠 More intelligent AI-powered recommendations.
-- 🛍️ Enhanced e-commerce competitor tracking.
-- 📱 Improved mobile experience.
-- 🌍 Additional market and regional coverage.
-- 📑 Exportable research reports.
-- 🔔 Personalized market alerts.
+### Limitations
+- Alpha Vantage free tier: **25 calls/day** (configure for production)
+- Gemini free tier: **60 requests/min** (adjust for scale)
+- Real-time data requires backend proxy for CORS
 
 ---
 
-## 🔒 Open Source License
+## 🚢 Deployment
 
-This project is licensed under the **MIT License**.
+### Vercel (Recommended)
 
-You are free to use, modify and distribute the software under the terms of the license.
+```bash
+# Install Vercel CLI
+npm install -g vercel
 
-See the `LICENSE` file for details.
+# Deploy
+vercel
+
+# Set environment variables in Vercel dashboard
+# NEXTAUTH_SECRET, AI_API_KEY, ALPHA_VANTAGE_API_KEY, etc.
+```
+
+### Railway / Render / Other Platforms
+
+1. Set all `.env` variables in platform dashboard
+2. Ensure `DATABASE_URL` for production Postgres
+3. Update `NEXTAUTH_URL` to your domain
+4. Deploy as standard Next.js app
 
 ---
 
-## ⭐ Support Our Project
+## 📊 Tech Stack
 
-If you find MarketSathi AI interesting:
-
-- ⭐ Star our GitHub repository.
-- 🐛 Report bugs and issues.
-- 💡 Suggest new features.
-- 🤝 Contribute to improvements.
-
-Your feedback and support motivate us to improve the project.
+- **Framework:** Next.js 14 (React 18)
+- **Styling:** Tailwind CSS + custom glassmorphism
+- **Animations:** Framer Motion
+- **Charts:** Recharts
+- **Auth:** NextAuth.js + Google OAuth
+- **Database:** PostgreSQL + Prisma ORM
+- **Icons:** Lucide React
+- **AI:** Google Gemini API
+- **Stock Data:** Alpha Vantage API
+- **PDF Export:** jsPDF + html-to-image
 
 ---
 
-<p align="center">
+## 🎯 Roadmap
 
-### 🏆 Developed for HackFlame 2.0
+### Phase 1 ✅ (Current)
+- Landing page & UI
+- Core modules (6 pages)
+- AI chat widget & assistant
+- Authentication (Google + email)
+- Admin panel
 
-**🚀 MarketSathi AI — Smarter Insights. Better Decisions.**
+### Phase 2 🔄 (Next)
+- PostgreSQL integration & user data persistence
+- Watchlist saving & personalization
+- Report history & download
+- Advanced charts (Chart.js integration ready)
+- Multilingual content
 
-🌐 <a href="https://market-sathi-ai.vercel.app/">Visit Live Application</a>
+### Phase 3 📈 (Future)
+- Mobile app (React Native)
+- Real-time WebSocket updates
+- Advanced portfolio management
+- Risk analysis & alerts
+- API for third-party integrations
 
-**Made with ❤️ by Team MarketSathi AI**
+---
 
-</p>
+## 📄 License
+
+**Free for everyone.** No restrictions. Use for personal, educational, or commercial purposes.
+
+---
+
+## 💬 Support & Feedback
+
+- **GitHub Issues:** Report bugs / suggest features
+- **Email:** support@marketsathi.ai (placeholder)
+- **Twitter:** @MarketSathiAI (placeholder)
+
+---
+
+## ⭐ Key Files to Review
+
+- **Landing Page:** `app/page.tsx`, `app/components/`
+- **API Routes:** `app/api/`
+- **Admin Panel:** `app/admin/page.tsx`
+- **Configuration:** `.env.local`, `tailwind.config.js`, `next.config.js`
+- **Database:** `prisma/schema.prisma`
+
+---
+
+**Built with ❤️ for market intelligence. Free for all. No strings attached.**
