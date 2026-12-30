@@ -464,14 +464,14 @@ Your feedback and support motivate us to improve the project.
 
 ---
 
-\<p align="center">
+<p align="center">
 
 ### 🏆 Developed for HackFlame 2.0
 
 **🚀 MarketSathi AI — Smarter Insights. Better Decisions.**
 
-🌐 \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">Visit Live Application\</a>
+🌐 <a href="https://market-sathi-ai.vercel.app/">Visit Live Application</a>
 
 **Made with ❤️ by Team MarketSathi AI**
 
-\</p>
+</p>
