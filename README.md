@@ -4,15 +4,7 @@
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_LIVE_APP-Visit_Now-16A34A?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_APP-Visit_Now-16A34A?style=for-the-badge)" alt="Live Application"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge](https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge)" alt="HackFlame 2.0"/>
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=next.js)" alt="Next.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel"/>
-\</p>
+\<p align="center">   \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">     \<img src="[https://img.shields.io/badge/🌐\_LIVE_APP-Visit_Now-16A34A?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_APP-Visit_Now-16A34A?style=for-the-badge)" alt="Live Application"/>   \</a>   \<img src="[https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge](https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge)" alt="HackFlame 2.0"/>   \<img src="[https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=next.js)" alt="Next.js"/>   \<img src="[https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript"/>   \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel"/> \</p>
 
 ---
 
