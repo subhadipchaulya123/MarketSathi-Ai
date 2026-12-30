@@ -1,8 +1,18 @@
 # 🚀 MarketSathi AI
 
 ### AI-Powered Business, E-Commerce & Market Research Intelligence Platform
+
 ---
-\<p align="center">   \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">     \<img src="[https://img.shields.io/badge/🌐\_LIVE_APP-Visit_Now-16A34A?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_APP-Visit_Now-16A34A?style=for-the-badge)" alt="Live Application"/>   \</a>   \<img src="[https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge](https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge)" alt="HackFlame 2.0"/>   \<img src="[https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=next.js)" alt="Next.js"/>   \<img src="[https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript"/>   \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel"/> \</p>
+
+\<p align="center">
+&#x20; \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_LIVE_APP-Visit_Now-16A34A?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_APP-Visit_Now-16A34A?style=for-the-badge)" alt="Live Application"/>
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge](https://img.shields.io/badge/Hackathon-HackFlame_2.0-orange?style=for-the-badge)" alt="HackFlame 2.0"/>
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge\&logo=next.js)" alt="Next.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Enabled-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript"/>
+&#x20; \<img src="[https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge\&logo=vercel)" alt="Vercel"/>
+\</p>
 
 ---
 
@@ -10,11 +20,7 @@
 
 **MarketSathi AI is developed as a hackathon project for HackFlame 2.0.**
 
-
-
 Our team aims to combine Artificial Intelligence, business intelligence, e-commerce research and financial market information into one intelligent platform.
-
-
 
 Through this project, we aim to demonstrate how AI-powered technologies can simplify market research, support entrepreneurs and help users explore business opportunities.
 
@@ -32,8 +38,6 @@ Explore the live application and experience AI-powered business and market intel
 
 **MarketSathi AI** is an intelligent web-based platform designed to assist entrepreneurs, business owners, e-commerce sellers, researchers and market enthusiasts.
 
-
-
 It brings multiple intelligent services together in one platform, including:
 
 - AI Assistant
@@ -43,8 +47,6 @@ It brings multiple intelligent services together in one platform, including:
 - Stock Market Intelligence
 
 The platform uses AI-powered generation and external market data integrations to help users explore business ideas, understand market trends, research products and obtain useful insights.
-
-
 
 Our goal is to make complex business and market information easier to explore through a centralized, user-friendly platform.
 
@@ -123,7 +125,8 @@ Our goal is to make complex business and market information easier to explore th
 ---
 
 ## 🏗️ Project Structure
-```
+
+```text
 MarketSathi-AI/
 │
 ├── app/
@@ -178,7 +181,8 @@ Install the following:
 - Visual Studio Code (recommended)
 
 Verify installation:
-```
+
+```bash
 node --version
 npm --version
 git --version
@@ -187,7 +191,8 @@ git --version
 ## 🪟 Windows Setup
 
 **Terminal:** Windows PowerShell
-```
+
+```powershell
 # Clone the repository
 git clone YOUR_GITHUB_REPOSITORY_URL
 
@@ -215,23 +220,24 @@ npm.cmd run dev
 
 Open `http://localhost:3000` in your browser.
 
-
-
 **Production build:**
-```
+
+```powershell
 npm.cmd run build
 npm.cmd run start
 ```
 
 **Deploy to Vercel:**
-```
+
+```powershell
 npx.cmd vercel --prod
 ```
 
 ## 🍎 macOS Setup
 
 **Terminal:** macOS Terminal
-```
+
+```bash
 # Clone repository
 git clone YOUR_GITHUB_REPOSITORY_URL
 
@@ -259,23 +265,24 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
-
-
 **Production build:**
-```
+
+```bash
 npm run build
 npm run start
 ```
 
 **Deploy to Vercel:**
-```
+
+```bash
 npx vercel --prod
 ```
 
 ## 🐧 Linux Setup
 
 **Terminal:** Linux Terminal
-```
+
+```bash
 # Clone repository
 git clone YOUR_GITHUB_REPOSITORY_URL
 
@@ -303,16 +310,16 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
-
-
 **Production build:**
-```
+
+```bash
 npm run build
 npm run start
 ```
 
 **Deploy to Vercel:**
-```
+
+```bash
 npx vercel --prod
 ```
 
@@ -321,7 +328,8 @@ npx vercel --prod
 ## 🔑 Environment Configuration
 
 Create `.env.local` in the root directory and configure your credentials.
-```
+
+```env
 # Application
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=
@@ -361,7 +369,8 @@ GOOGLE_CLIENT_SECRET=
 ## 🗄️ Database Setup
 
 MarketSathi AI uses Prisma ORM and PostgreSQL.
-```
+
+```bash
 # Generate Prisma Client
 npx prisma generate
 
@@ -414,19 +423,11 @@ npx prisma validate
 
 This project is licensed under the **MIT License**.
 
-
-
 You are free to use, modify and distribute the software under the terms of the license.
-
-
 
 See the `LICENSE` file for details.
 
-
-
 ---
-
-
 
 # 👥 Meet Our Team
 
@@ -445,11 +446,7 @@ We are a team of four members working together to develop MarketSathi AI through
 
 Every member contributes to the development process through their respective responsibilities.
 
-
-
 Our collaboration combines technical development, research, design, testing and deployment to create a useful and accessible AI-powered platform.
-
-
 
 ---
 
@@ -472,14 +469,8 @@ Your feedback and support motivate us to improve the project.
 
 **🚀 MarketSathi AI — Smarter Insights. Better Decisions.**
 
-
-
 🌐 \<a href="[https://market-sathi-ai.vercel.app/](https://market-sathi-ai.vercel.app/)">Visit Live Application\</a>
-
-
 
 **Made with ❤️ by Team MarketSathi AI**
 
-
-
-\</p>     aytar mato same to same rakho
+\</p>
