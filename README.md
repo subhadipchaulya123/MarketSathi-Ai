@@ -195,7 +195,7 @@ git --version
 
 ```powershell
 # Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/subhadipchaulya123/MarketSathi-Ai
 
 # Enter the project directory
 cd "MarketSathi-AI"
@@ -240,7 +240,7 @@ npx.cmd vercel --prod
 
 ```bash
 # Clone repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/subhadipchaulya123/MarketSathi-Ai
 
 # Enter project directory
 cd "MarketSathi-AI"
@@ -285,7 +285,7 @@ npx vercel --prod
 
 ```bash
 # Clone repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/subhadipchaulya123/MarketSathi-Ai
 
 # Enter project directory
 cd "MarketSathi-AI"
